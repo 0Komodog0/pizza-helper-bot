@@ -1,10 +1,12 @@
 // WELCOME: geeft elk nieuw lid de rol Courier en plaatst een welkomstbericht in #welcome.
 const { EmbedBuilder } = require('discord.js');
 const { roles, channels, colors } = require('./config');
+const { syncRoles } = require('./levels');
 
 async function onJoin(member) {
   if (member.user.bot) return;
   await member.roles.add(roles.courier).catch((e) => console.error('Rol geven mislukt:', e.message));
+  await syncRoles(member).catch((e) => console.error('Levelrol geven mislukt:', e.message)); // voor wie terugkomt
   const channel = await member.guild.channels.fetch(channels.welcome);
   await channel.send({
     content: `${member}`,

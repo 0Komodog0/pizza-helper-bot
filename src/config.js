@@ -17,6 +17,7 @@ module.exports = {
     faq: '1588557142875443362',
     giveaways: '1588557144129544192',
     polls: '1588557145031577600',
+    levels: '1588568146938171493',
   },
   roles: {
     owner: '1588553900686835725',
@@ -28,6 +29,19 @@ module.exports = {
     topCourier: '1588554665920954409',
     courier: '1588554667590156309',
   },
+  // Levelrollen, van hoog naar laag. Een lid heeft alleen de hoogste die is gehaald.
+  levelRoles: [
+    { level: 50, id: '1588568138239180840', name: 'Pizza Legend' },
+    { level: 40, id: '1588568139036229662', name: 'City Champion' },
+    { level: 30, id: '1588568139778498610', name: 'Pizza Boss' },
+    { level: 25, id: '1588568140588122204', name: 'Delivery Expert' },
+    { level: 20, id: '1588568141980499988', name: 'Speedy Courier' },
+    { level: 15, id: '1588568142244876491', name: 'Scooter Rider' },
+    { level: 10, id: '1588568143964413962', name: 'Dough Roller' },
+    { level: 5, id: '1588568144962912487', name: 'Pizza Rookie' },
+  ],
+  // Hoeveel punten (XP) je krijgt. Typen telt maximaal één keer per minuut, tegen spam.
+  xp: { messageMin: 15, messageMax: 25, messageCooldownSeconds: 60, voicePerMinute: 8 },
   // Rollen die leden zelf kunnen kiezen met een knop in #reaction-roles.
   selfRoles: [
     { id: '1588557135841730610', label: 'Game News', emoji: '🔔' },
