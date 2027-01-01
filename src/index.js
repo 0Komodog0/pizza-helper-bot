@@ -17,6 +17,7 @@ const giveaways = require('./giveaways');
 const polls = require('./polls');
 const version = require('./version');
 const levels = require('./levels');
+const boosts = require('./boosts');
 const store = require('./store');
 
 const definitions = [commands, faq, roblox, giveaways, polls, version, levels].flatMap((m) => m.definitions);
@@ -51,7 +52,9 @@ client.on(Events.GuildMemberAdd, (member) => {
 });
 
 client.on(Events.MessageCreate, (message) => {
-  if (message.guildId === guildId) levels.onMessage(message).catch((e) => console.error('XP mislukt:', e.message));
+  if (message.guildId !== guildId) return;
+  levels.onMessage(message).catch((e) => console.error('XP mislukt:', e.message));
+  boosts.onMessage(message).catch((e) => console.error('Boostmelding mislukt:', e.message));
 });
 
 async function route(i) {

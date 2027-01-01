@@ -17,6 +17,7 @@ De Discord-bot van Pizza Delivery Chaos.
 | `src/roblox.js` | De link naar de game |
 | `src/giveaways.js` | Giveaways starten, eindigen en opnieuw loten |
 | `src/polls.js` | Polls plaatsen |
+| `src/boosts.js` | Bedankje in #boosts met wie er boost |
 | `src/levels.js` | Levels voor typen en voice, met eigen rollen |
 | `src/version.js` | `/version`: laat zien welke versie draait |
 | `src/store.js` | Bewaart giveaways en de link in `data.json` |
