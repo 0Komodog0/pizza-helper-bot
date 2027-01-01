@@ -1,9 +1,9 @@
-// STORE: bewaart gegevens (giveaways, link en XP) in data.json, zodat ze een herstart overleven.
+// STORE: bewaart gegevens (giveaways, link, XP en tickets) in data.json, zodat ze een herstart overleven.
 const fs = require('node:fs');
 const path = require('node:path');
 const file = process.env.DATA_FILE ?? path.join(__dirname, '..', 'data.json');
 
-const data = { robloxUrl: null, giveaways: {}, xp: {} };
+const data = { robloxUrl: null, giveaways: {}, xp: {}, tickets: {}, ticketCount: 0 };
 if (fs.existsSync(file)) Object.assign(data, JSON.parse(fs.readFileSync(file, 'utf8')));
 
 // Eerst naar een tijdelijk bestand, zodat data.json nooit half geschreven is.

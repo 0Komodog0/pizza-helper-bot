@@ -1,6 +1,6 @@
 {
   "name": "pizza-helper",
-  "version": "1.4.1",
+  "version": "1.5.0",
   "private": true,
   "description": "Discord-bot voor Pizza Delivery Chaos",
   "main": "src/index.js",

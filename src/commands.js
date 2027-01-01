@@ -42,7 +42,7 @@ async function log(guild, text) {
 const run = {
   help: (i) => reply(i,
     `**🍕 Pizza Helper**\n🎫 Need help? Open a ticket in <#${channels.support}>.\n🎭 Pick your roles in <#${channels.pickRoles}>.\n\`/roblox\` get the game link\n\`/faq\` quick answers\n\`/level\` see your level\n\`/leaderboard\` see the top 10\n\n` +
-    '**Staff Team**\n`/announce` post news\n`/role give` and `/role take` change roles\n`/giveaway` start, end or reroll\n`/poll` ask a question\n`/setlink` change the game link\n\n' +
+    '**Staff Team**\n`/ticket add` and `/ticket remove` change who can read a ticket\n`/announce` post news\n`/role give` and `/role take` change roles\n`/giveaway` start, end or reroll\n`/poll` ask a question\n`/setlink` change the game link\n\n' +
     '**Moderators**\n`/timeout` mute someone for a while\n`/clear` delete recent messages'),
 
   announce(i) {

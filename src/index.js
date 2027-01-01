@@ -20,8 +20,8 @@ const levels = require('./levels');
 const boosts = require('./boosts');
 const store = require('./store');
 
-const definitions = [commands, faq, roblox, giveaways, polls, version, levels].flatMap((m) => m.definitions);
-const run = Object.assign({}, commands.run, faq.run, roblox.run, giveaways.run, polls.run, version.run, levels.run);
+const definitions = [commands, faq, roblox, giveaways, polls, version, levels, tickets].flatMap((m) => m.definitions);
+const run = Object.assign({}, commands.run, faq.run, roblox.run, giveaways.run, polls.run, version.run, levels.run, tickets.run);
 
 const client = new Client({
   intents: [
@@ -63,7 +63,7 @@ async function route(i) {
   if (i.isModalSubmit() && i.customId.startsWith('announce:')) return commands.postNews(i);
   if (i.isButton() && i.customId.startsWith('selfrole:')) return selfroles.toggle(i);
   if (i.isButton() && i.customId === 'giveaway:join') return giveaways.join(i);
-  if ((i.isButton() || i.isModalSubmit()) && i.customId.startsWith('ticket:')) return tickets.handle(i);
+  if ((i.isButton() || i.isStringSelectMenu() || i.isModalSubmit()) && i.customId.startsWith('ticket:')) return tickets.handle(i);
 }
 
 client.on(Events.InteractionCreate, async (i) => {

@@ -10,7 +10,8 @@ De Discord-bot van Pizza Delivery Chaos.
 | `src/config.js` | Alle instellingen: kanalen, rollen, kleuren |
 | `src/permissions.js` | Wie mag wat |
 | `src/welcome.js` | Welkomstbericht en de rol Courier |
-| `src/tickets.js` | Het ticketsysteem |
+| `src/tickets.js` | Tickets: openen, oppakken, sluiten, heropenen |
+| `src/ticketlog.js` | Verslag van elk gesloten ticket voor staff |
 | `src/commands.js` | De commando's met `/` |
 | `src/selfroles.js` | Knoppen waarmee leden zelf rollen kiezen |
 | `src/faq.js` | Vragen en antwoorden, hier pas je ze aan |
