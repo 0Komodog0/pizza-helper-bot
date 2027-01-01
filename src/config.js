@@ -9,7 +9,7 @@ module.exports = {
     'bug-reports': '1588553328814727168',
     support: '1588556620365963304',
     ticketCategory: '1588556621720584373',
-    ticketLogs: 'NOG_MAKEN',
+    ticketLogs: '1588590073807507586',
     staffReports: '1588554682895171768',
     announcements: '1588553322238050376',
     updates: '1588556210922324000',
