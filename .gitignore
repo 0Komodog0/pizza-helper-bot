@@ -1,0 +1,11 @@
+.env
+.env.*
+node_modules/
+package-lock.json
+data.json
+data.json.tmp
+*.zip
+.npmrc
+.config/
+.npm/
+.cache/
