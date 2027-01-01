@@ -15,9 +15,10 @@ const faq = require('./faq');
 const roblox = require('./roblox');
 const giveaways = require('./giveaways');
 const polls = require('./polls');
+const version = require('./version');
 
-const definitions = [commands, faq, roblox, giveaways, polls].flatMap((m) => m.definitions);
-const run = Object.assign({}, commands.run, faq.run, roblox.run, giveaways.run, polls.run);
+const definitions = [commands, faq, roblox, giveaways, polls, version].flatMap((m) => m.definitions);
+const run = Object.assign({}, commands.run, faq.run, roblox.run, giveaways.run, polls.run, version.run);
 
 const client = new Client({
   intents: [GatewayIntentBits.Guilds, GatewayIntentBits.GuildMembers],
