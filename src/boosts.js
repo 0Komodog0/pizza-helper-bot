@@ -1,5 +1,5 @@
 // BOOSTS: plaatst een bedankje in #boosts met wie de server boost.
-// Discord zet bij elke boost zelf een systeembericht in de server. De bot reageert daarop.
+// Discord zet bij elke boost zelf een kale regel in #boosts. De bot vervangt die door een mooi bericht.
 const { EmbedBuilder, MessageType } = require('discord.js');
 const { channels } = require('./config');
 
@@ -24,6 +24,8 @@ async function onMessage(message) {
         .setThumbnail(author.displayAvatarURL()),
     ],
   });
+  // pas weghalen als het eigen bericht er staat, zodat er nooit een boost verdwijnt
+  await message.delete().catch((e) => console.error('Kale boostregel weghalen mislukt:', e.message));
 }
 
 module.exports = { onMessage };
